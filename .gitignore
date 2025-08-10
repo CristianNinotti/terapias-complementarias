@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+
+# Builds de producción
+dist/
+build/
+
+# Archivos de lock si no querés versionarlos (opcional, yo recomiendo dejarlos)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb
+
+# Archivos de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuración de IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
