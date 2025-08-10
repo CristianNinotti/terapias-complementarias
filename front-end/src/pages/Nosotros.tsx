@@ -4,7 +4,11 @@ import SEO from "@/components/SEO";
 
 const Nosotros = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-background">
+    <div className="min-h-screen flex flex-col bg-background bg-cover bg-center"
+      style={{
+        backgroundImage: "url('/img/FondoBody.png')",
+        backgroundPosition: "center 80%" //
+      }}>
       <SEO title="Nosotros | Terapias alternativas" description="Conocé nuestro enfoque humano y respetuoso para tu bienestar integral." canonicalPath="/nosotros" />
       <Header />
       <main className="container mx-auto flex-1 py-12 md:py-16">

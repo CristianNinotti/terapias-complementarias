@@ -4,7 +4,12 @@ import SEO from "@/components/SEO";
 
 const Sesiones = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-background">
+    <div className="min-h-screen flex flex-col bg-background bg-cover bg-center"
+      style={{
+        backgroundImage: "url('/img/FondoBody.png')",
+        backgroundPosition: "center 80%" //
+      }}
+    >
       <SEO title="Sesiones | Terapias alternativas" description="Explorá nuestras sesiones: Reiki, Sonoterapia y Flores de Bach." canonicalPath="/sesiones" />
       <Header />
       <main className="container mx-auto flex-1 py-12 md:py-16">

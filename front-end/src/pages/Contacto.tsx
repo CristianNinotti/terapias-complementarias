@@ -5,7 +5,11 @@ import { Button } from "@/components/ui/button";
 
 const Contacto = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-background">
+    <div className="min-h-screen flex flex-col bg-background bg-cover bg-center"
+      style={{
+        backgroundImage: "url('/img/FondoBody.png')",
+        backgroundPosition: "center 80%" //
+      }}>
       <SEO title="Contacto | Terapias alternativas" description="Reservá tu sesión o escribinos por consultas. Estamos para ayudarte." canonicalPath="/contacto" />
       <Header />
       <main className="container mx-auto flex-1 py-12 md:py-16">

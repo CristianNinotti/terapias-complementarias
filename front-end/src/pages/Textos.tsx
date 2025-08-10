@@ -4,7 +4,11 @@ import SEO from "@/components/SEO";
 
 const Textos = () => {
   return (
-    <div className="min-h-screen flex flex-col bg-background">
+    <div className="min-h-screen flex flex-col bg-background bg-cover bg-center"
+      style={{
+        backgroundImage: "url('/img/FondoBody.png')",
+        backgroundPosition: "center 80%" //
+      }}>
       <SEO title="Textos | Terapias alternativas" description="Lecturas breves sobre bienestar, respiración consciente y descanso." canonicalPath="/textos" />
       <Header />
       <main className="container mx-auto flex-1 py-12 md:py-16">
