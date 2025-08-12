@@ -43,7 +43,7 @@ const Contacto = () => {
     <div
       className="min-h-screen flex flex-col bg-background bg-cover bg-center"
       style={{
-        backgroundImage: "url('/img/FondoBody.png')",
+        backgroundImage: "url('/img/FondoBody2.png')",
         backgroundPosition: "center 80%",
       }}
     >

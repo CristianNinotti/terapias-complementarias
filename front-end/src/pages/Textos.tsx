@@ -6,7 +6,7 @@ const Textos = () => {
   return (
     <div className="min-h-screen flex flex-col bg-background bg-cover bg-center"
       style={{
-        backgroundImage: "url('/img/FondoBody.png')",
+        backgroundImage: "url('/img/FondoBody2.png')",
         backgroundPosition: "center 80%" //
       }}>
       <SEO title="Textos | Terapias alternativas" description="Lecturas breves sobre bienestar, respiración consciente y descanso." canonicalPath="/textos" />
