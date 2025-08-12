@@ -6,7 +6,7 @@ const Nosotros = () => {
   return (
     <div className="min-h-screen flex flex-col bg-background bg-cover bg-center"
       style={{
-        backgroundImage: "url('/img/FondoBody.png')",
+        backgroundImage: "url('/img/FondoBody2.png')",
         backgroundPosition: "center 80%" //
       }}>
       <SEO title="Nosotros | Terapias alternativas" description="Conocé nuestro enfoque humano y respetuoso para tu bienestar integral." canonicalPath="/nosotros" />
