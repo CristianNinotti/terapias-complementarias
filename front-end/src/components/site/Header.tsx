@@ -4,7 +4,10 @@ import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
-    <header className="border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header
+      className="border-b"
+      style={{ backgroundColor: "#F5E9DA" }}
+    >
       <div className="container mx-auto flex items-center justify-between py-4">
         <Link to="/" className="flex items-center gap-3">
           <img
