@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo-lotus.png";
+import logo from "@/assets/logo-lotus2.png"; // Cambiado a logo-lotus2.png
 import { Link } from "react-router-dom";
 
 const Header = () => {
@@ -19,7 +19,12 @@ const Header = () => {
             fetchPriority="high"
             className="select-none"
           />
-          <span className="text-lg font-semibold tracking-tight">Terapias Alternativas</span>
+          <span
+            className="text-lg font-semibold tracking-tight transition-all duration-200 hover:scale-125"
+            style={{ display: "inline-block" }}
+          >
+            Volver a mi
+          </span>
         </Link>
         <nav aria-label="Principal" className="hidden md:flex items-center gap-1">
           <Button variant="ghost" asChild>
