@@ -9,7 +9,7 @@ import { X, Maximize2 } from "lucide-react"; // iconos
 const textosData = [
   { src: "/img/Frase1.jpeg", alt: "Tu poder no hace ruido pero transforma todo" },
   { src: "/img/Frase2.jpeg", alt: "Sanar no es volver a ser quien eras" },
-  { src: "/img/Frase7.jpeg", alt: "Volver a mí desde adentro" },
+  { src: "/img/Frase3.jpeg", alt: "Volver a mí desde adentro" },
   { src: "/img/Frase4.jpeg", alt: "No necesitas parecerte a nadie para ser la más poderosa de tu lugar" },
   { src: "/img/Frase5.jpeg", alt: "Respirar para soltar 3" },
   { src: "/img/Frase6.jpeg", alt: "Descanso y energía 4" },
