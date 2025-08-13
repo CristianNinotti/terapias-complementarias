@@ -3,7 +3,6 @@ import Footer from "@/components/site/Footer";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
-import { FaEnvelope } from "react-icons/fa";
 import { useState } from "react";
 import { Loader2, CheckCircle2 } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
@@ -69,16 +68,6 @@ const Contacto = () => {
               >
                 <FaInstagram size={18} /> Instagram
               </a>
-            </Button>
-
-            <Button
-              onClick={() =>
-                document.getElementById("email-form")?.scrollIntoView({ behavior: "smooth" })
-              }
-            >
-              <span className="flex items-center gap-2">
-                <FaEnvelope size={18} /> Email
-              </span>
             </Button>
 
             <Button asChild>
