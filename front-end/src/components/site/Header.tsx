@@ -8,16 +8,14 @@ const Header = () => {
       className="border-b"
       style={{ backgroundColor: "#F5E9DA" }}
     >
-      <div className="container mx-auto flex items-center justify-between py-4">
-        <Link to="/" className="flex items-center gap-3">
+      <div className="container mx-auto flex items-center justify-between h-20">
+        <Link to="/" className="flex items-center h-full">
           <img
             src={logo}
             alt="Logo flor de loto - Terapias alternativas"
-            width={36}
-            height={36}
             loading="eager"
             fetchPriority="high"
-            className="select-none"
+            className="block h-28 w-28 select-none"
           />
           <span
             className="text-lg font-semibold tracking-tight transition-all duration-200 hover:scale-125"
