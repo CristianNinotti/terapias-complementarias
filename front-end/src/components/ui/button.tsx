@@ -16,9 +16,10 @@ const buttonVariants = cva(
           "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
         secondary:
           "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         hero: "bg-[image:var(--gradient-hero)] text-primary-foreground shadow-[var(--shadow-elegant)] transition-[filter,box-shadow] hover:brightness-105 hover:shadow-[var(--shadow-glow)]",
+        ghost: "bg-transparent hover:bg-transparent hover:text-accent-foreground",
+        navlink:"relative overflow-hidden bg-transparent hover:bg-transparent after:absolute after:bottom-[4px] after:left-1/2 after:translate-x-[-50%] after:h-[2px] after:w-0 after:bg-current after:transition-all after:duration-300 hover:after:w-[60%]"
       },
       size: {
         default: "h-10 px-4 py-2",
