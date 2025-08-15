@@ -1,34 +1,43 @@
+import { useState } from "react";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import SEO from "@/components/SEO";
+import SesionesCard from "@/components/SesionesCard";
+import SesionesModal from "@/components/SesionesModal";
+import { sesionesData, type Sesion } from "@/lib/sesiones";
 
 const Sesiones = () => {
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState<Sesion | null>(null);
+
+  const abrir = (s: Sesion) => {
+    setActive(s);
+    setOpen(true);
+  };
+
   return (
-    <div className="min-h-screen flex flex-col bg-background bg-cover bg-center"
-      style={{
-        backgroundImage: "url('/img/FondoBody2.png')",
-        backgroundPosition: "center 80%" //
-      }}
+    <div
+      className="min-h-dvh flex flex-col bg-background bg-cover bg-center"
+      style={{ backgroundImage: "url('/img/FondoBody2.png')", backgroundPosition: "center 80%" }}
     >
       <SEO title="Sesiones | Terapias alternativas" description="Explorá nuestras sesiones: Reiki, Sonoterapia y Flores de Bach." canonicalPath="/sesiones" />
       <Header />
-      <main className="container mx-auto flex-1 py-12 md:py-16">
-        <h1 className="text-3xl md:text-4xl font-bold mb-6">Sesiones</h1>
+
+      <main className="container mx-auto flex-1 py-12 md:py-16 min-h-[calc(100dvh-var(--header-h)-var(--footer-h))]">
+        <h1 className="relative text-3xl md:text-4xl font-semibold tracking-tight text-emerald-800 mb-8 pb-2 
+                       after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full">
+          Sesiones
+        </h1>
+
         <div className="grid gap-6 md:grid-cols-3">
-          <article className="rounded-lg border bg-card p-6 shadow-sm">
-            <h2 className="font-semibold mb-2">Reiki</h2>
-            <p className="text-muted-foreground">Armonización energética para equilibrar cuerpo y mente.</p>
-          </article>
-          <article className="rounded-lg border bg-card p-6 shadow-sm">
-            <h2 className="font-semibold mb-2">Sonoterapia</h2>
-            <p className="text-muted-foreground">Vibraciones sonoras para soltar tensiones y calmar el sistema nervioso.</p>
-          </article>
-          <article className="rounded-lg border bg-card p-6 shadow-sm">
-            <h2 className="font-semibold mb-2">Flores de Bach</h2>
-            <p className="text-muted-foreground">Esencias florales para acompañar procesos emocionales.</p>
-          </article>
+          {sesionesData.map((s) => (
+            <SesionesCard key={s.title} data={s} onOpen={abrir} />
+          ))}
         </div>
+
+        <SesionesModal open={open} onOpenChange={setOpen} data={active} />
       </main>
+
       <Footer />
     </div>
   );
