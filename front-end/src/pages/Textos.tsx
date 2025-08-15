@@ -37,7 +37,8 @@ const Textos = () => {
       <Header />
 
       <main className="container mx-auto flex-1 py-12 md:py-16">
-        <h1 className="text-3xl md:text-4xl font-bold mb-6">Frases Sanadoras</h1>
+        <h1 className="relative text-3xl md:text-4xl font-semibold tracking-tight text-emerald-800 mb-8 pb-2 
+                       after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full">Frases Sanadoras</h1>
 
         <div className="grid gap-6 md:grid-cols-2">
           {textosData.map((item, i) => (
