@@ -19,7 +19,8 @@ const Index = () => {
           muted
           loop
           playsInline
-          className="absolute top-0 left-0 min-w-full min-h-full w-auto h-auto object-contain z-0"
+          className="absolute left-0 min-w-full min-h-full w-auto h-auto object-contain z-0"
+          style={{ top: "-40px" }} // Ajusta el valor según lo que necesites
         />
         {/* Capa para oscurecer el video si lo deseas */}
         <div className="absolute top-0 left-0 w-full h-full bg-black/30 z-10" />
