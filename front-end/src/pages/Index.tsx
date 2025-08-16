@@ -1,19 +1,25 @@
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
+import SEO from "@/components/SEO";
 
 const Index = () => {
   return (
-    <div id="inicio" className="min-h-screen flex flex-col bg-background">
+    <div id="inicio" className="min-h-screen flex flex-col bg-background relative overflow-hidden">
+      <SEO
+        title="Volver a mi | Terapias alternativas"
+        description="Espacio de bienestar, calma y presencia. Terapias alternativas para tu equilibrio físico, emocional y energético."
+        canonicalPath="/"
+      />
       <Header />
-      <main className="flex-1 relative overflow-hidden">
-        {/* Video de fondo SOLO para el main */}
+      <main className="flex-1 relative overflow-hidden min-h-full">
+        {/* Video de fondo SOLO para el body (main) */}
         <video
-          src="/videos/Video1.mp4"
+          src="/videos/Meditacion.mp4"
           autoPlay
           muted
           loop
           playsInline
-          className="absolute top-0 left-0 w-full h-full object-cover z-0"
+          className="absolute top-0 left-0 min-w-full min-h-full w-auto h-auto object-contain z-0"
         />
         {/* Capa para oscurecer el video si lo deseas */}
         <div className="absolute top-0 left-0 w-full h-full bg-black/30 z-10" />
