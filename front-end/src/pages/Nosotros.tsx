@@ -3,7 +3,9 @@ import Footer from "@/components/site/Footer";
 import SEO from "@/components/SEO";
 
 const Nosotros = () => {
+
   return (
+    
     <div
       className="min-h-[900px] flex flex-col bg-[#f0d4ad] bg-no-repeat"
       style={{
