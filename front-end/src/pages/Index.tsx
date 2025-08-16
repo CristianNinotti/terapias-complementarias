@@ -11,16 +11,21 @@ const Index = () => {
         canonicalPath="/"
       />
       <Header />
-      <main className="flex-1 relative overflow-hidden min-h-full">
+      <main className="flex-1 relative overflow-hidden min-h-full w-full">
         {/* Video de fondo SOLO para el body (main) */}
-        <video
-          src="/videos/Meditacion.mp4"
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="absolute top-0 left-0 w-full h-full object-cover z-0"
-        />
+
+
+        <div className="absolute inset-0 w-full h-full flex items-center justify-center z-0">
+          <video
+            src="/videos/Meditacion.mp4"
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="w-full h-full object-cover"
+          ></video>
+        </div>
+
         {/* Capa para oscurecer el video si lo deseas */}
         <div className="absolute top-0 left-0 w-full h-full bg-black/30 z-10" />
         <section className="container mx-auto py-16 md:py-24 relative z-20">
