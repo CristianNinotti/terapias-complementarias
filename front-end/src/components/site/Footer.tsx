@@ -9,7 +9,7 @@ const Footer = () => {
       style={{ backgroundColor: "#F5E9DA" }}
       aria-labelledby="site-footer"
     >
-      <div className="container mx-auto px-4 py-6 grid gap-6 sm:grid-cols-3 items-center min-h-[var(--footer-h)]">
+      <div className="container mx-auto px-4 py-6 grid gap-6 sm:grid-cols-2 items-center min-h-[var(--footer-h)]">
         {/* Izquierda: logo + nombre + frase */}
         <div className="flex items-center gap-3">
           <img
@@ -27,29 +27,6 @@ const Footer = () => {
             </p>
           </div>
         </div>
-
-        {/* Centro: enlaces rápidos */}
-        <nav
-          aria-label="Enlaces rápidos"
-          className="flex flex-col sm:flex-row justify-center gap-2 sm:gap-4 text-sm text-neutral-800"
-        >
-          {[
-            { to: "/sesiones", label: "Sesiones" },
-            { to: "/nosotros", label: "Nosotros" },
-            { to: "/contacto", label: "Contacto" },
-            { to: "/textos", label: "Textos" },
-          ].map((item) => (
-            <Link
-              key={item.to}
-              to={item.to}
-              className="group inline-block hover:text-neutral-900 transition-colors duration-500"
-            >
-              <span className="relative inline-block after:absolute after:bottom-[-2px] after:left-1/2 after:translate-x-[-50%] after:h-[1px] after:w-0 after:bg-current after:transition-all after:duration-500 group-hover:after:w-[60%]">
-                {item.label}
-              </span>
-            </Link>
-          ))}
-        </nav>
 
         {/* Derecha: datos + redes */}
         <div className="text-sm text-neutral-900 sm:text-right space-y-1">
