@@ -14,7 +14,7 @@ const Index = () => {
       <main className="flex-1 relative overflow-hidden min-h-full">
         {/* Video de fondo SOLO para el body (main) */}
         <video
-          src="/videos/Meditacion.mp4"
+          src="/videos/HumoSahumerio.mp4"
           autoPlay
           muted
           loop
