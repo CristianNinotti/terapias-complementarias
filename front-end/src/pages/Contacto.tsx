@@ -6,6 +6,7 @@ import { FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { useState } from "react";
 import { Loader2, CheckCircle2, XCircle } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import BackgroundLayout from "@/components/BackgroundLayout";
 
 const Contacto = () => {
   // Estados
@@ -59,12 +60,9 @@ const Contacto = () => {
   };
 
   return (
+    <BackgroundLayout>
     <div
-      className="min-h-screen flex flex-col bg-background bg-cover bg-center"
-      style={{
-        backgroundImage: "url('/img/FondoBody2.png')",
-        backgroundPosition: "center 80%",
-      }}
+
     >
       <SEO
         title="Contacto | Terapias alternativas"
@@ -237,6 +235,7 @@ const Contacto = () => {
         </DialogContent>
       </Dialog>
     </div>
+    </BackgroundLayout>
   );
 };
 

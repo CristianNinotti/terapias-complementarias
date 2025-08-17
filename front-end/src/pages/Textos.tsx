@@ -4,6 +4,7 @@ import Footer from "@/components/site/Footer";
 import SEO from "@/components/SEO";
 import { Card } from "@/components/ui/card";
 import { X, Maximize2 } from "lucide-react"; // iconos
+import BackgroundLayout from "@/components/BackgroundLayout";
 
 // Array completo con imagenes de ejemplo, cambiar alters y nombres cuando se introduzcan las imagenes del proyecto real, no OLVIDARME //
 const textosData = [
@@ -23,6 +24,7 @@ const Textos = () => {
   };
 
   return (
+    <BackgroundLayout>
     <div
       className="min-h-screen flex flex-col bg-background bg-cover bg-center"
       style={{ backgroundImage: "url('/img/FondoBody2.png')", backgroundPosition: "center 80%" }}
@@ -97,6 +99,7 @@ const Textos = () => {
         </div>
       )}
     </div>
+    </BackgroundLayout>
   );
 };
 
