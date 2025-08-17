@@ -21,8 +21,22 @@ const Index = () => {
           playsInline
           className="absolute top-0 left-0 min-w-full min-h-full w-auto h-auto object-contain z-0"
         />
+        {/* Difuminado arriba */}
+        <div
+          className="absolute top-0 left-0 w-full h-64 z-10 pointer-events-none"
+          style={{
+            background: "linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, transparent 100%)"
+          }}
+        />
+        {/* Difuminado abajo */}
+        <div
+          className="absolute bottom-0 left-0 w-full h-64 z-10 pointer-events-none"
+          style={{
+            background: "linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%)"
+          }}
+        />
         {/* Capa para oscurecer el video si lo deseas */}
-        <div className="absolute top-0 left-0 w-full h-full bg-black/30 z-10" />
+        <div className="absolute top-0 left-0 w-full h-full bg-black/3 z-10 pointer-events-none" />
         <section className="container mx-auto py-16 md:py-24 relative z-20">
           <article className="mx-auto max-w-3xl text-center">
             <h1
