@@ -43,13 +43,13 @@ const Index = () => {
               className="text-4xl md:text-5xl font-extrabold tracking-tight mb-6"
               style={{ color: "#FFF9F0" }}
             >
-              Terapias alternativas para tu bienestar
+              Terapias complementarias para tu bienestar
             </h1>
             <p
               className="text-lg md:text-xl mb-8"
               style={{ color: "#FFF9F0" }}
             >
-              Acompañamiento humano y respetuoso para reconectar con tu equilibrio físico, emocional y energético.
+              Te acompaño a transitar un proceso único de autoindagación y autoconocimiento, con el fin de dejar de ser quien crees ser, y comenzar a ser quien eres.
             </p>
           </article>
         </section>

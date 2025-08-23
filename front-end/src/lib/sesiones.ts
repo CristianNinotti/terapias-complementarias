@@ -1,4 +1,4 @@
-import { Flower2, Waves, Sparkles, Leaf, Wind, Music2, LucideIcon  } from "lucide-react";
+import { Flower2, Waves, Sparkles, Leaf, Wind, Music2, LucideIcon, Trees, BrainCircuit, Eye  } from "lucide-react";
 
 export type Sesion = {
   title: string;
@@ -10,75 +10,34 @@ export type Sesion = {
 
 export const sesionesData: Sesion[] = [
   {
-    title: "Reiki",
-    desc: "Armonización energética para equilibrar cuerpo y mente.",
-    alt: "Sesión de Reiki: imposición de manos para armonizar centros energéticos y aliviar tensiones.",
-    Icon: Flower2,
+    title: "Bioneuroemoción",
+    desc: "Es un método humanista que acompaña a las personas a ampliar su conciencia a través de la comprensión de los patrones inconscientes de percepción y comportamiento que se expresan en sus conflictos con la finalidad de mejorar la salud emocional.",
+    alt: "¿Para qué sirve? Una sesión de Bioneuroemoción tiene un enfoque terapéutico que busca identificar y liberar emociones reprimidas o conflictos inconscientes que pueden estar afectando la salud física y emocional de una persona. ",
+    Icon: Trees,
     detalle: [
-      "Restablece el flujo energético y promueve relax profundo.",
-      "Acompaña procesos de ansiedad, insomnio y estrés.",
-      "Se realiza con ropa, sin contacto invasivo.",
-      "Duración: 50–60 minutos.",
+      "Precio: $ 27.000 ARS",
+      "Duración: Tiempo indefinido",
     ],
   },
   {
-    title: "Sonoterapia",
-    desc: "Vibraciones que calman el sistema nervioso y sueltan tensiones.",
-    alt: "Sesión de Sonoterapia con cuencos y frecuencias suaves para relajar cuerpo y mente.",
-    Icon: Waves,
+    title: "PNL Programación Neurolingüística",
+    desc: "Es un conjunto de métodos y técnicas del lenguaje destinadas a ser aplicadas en la vida cotidiana para la consecución, a corto plazo, de metas profesionales y personales que mejoran la calidad de vida.",
+    alt: "¿Para qué sirve? Las sesiones de PNL sirven para identificar y eliminar los bloqueos mentales que se interponen para alcanzar el éxito de una meta específica, además de mejorar la comunicación con uno mismo y con el entorno que nos rodea. Es un buen inicio para ampliar el autoconocimiento sobre los recursos, las capacidades y las habilidades propias.",
+    Icon: BrainCircuit,
     detalle: [
-      "Uso de cuencos, diapasones y sonidos armónicos.",
-      "Facilita la liberación de tensiones musculares.",
-      "Ideal para mente inquieta y nerviosismo.",
-      "Duración: 45–60 minutos.",
+      "Precio: $ 20.000 ARS",
+      "Duración: 45 minutos",
     ],
   },
   {
-    title: "Flores de Bach",
-    desc: "Esencias para acompañar procesos emocionales con suavidad.",
-    alt: "Consulta de Flores de Bach para equilibrar emociones con fórmulas personalizadas.",
-    Icon: Sparkles,
+    title: "Lectura de Registros Akáshicos",
+    desc: "Es una práctica espiritual que busca acceder a la información contenida en los Registros Akáshicos, un campo energético que contiene el archivo de todas las experiencias del alma a través del tiempo.",
+    alt: "¿Para qué sirve? Esta práctica ofrece información sobre el propósito de vida, las herencias generacionales, patrones repetitivos, bloqueos emocionales y relacionales y toda aquella información que se desea saber, con el objetivo de promover la autoconciencia, el crecimiento personal y la sanación.",
+    Icon: Eye,
     detalle: [
-      "Entrevista breve para conocer tu momento emocional.",
-      "Preparado personalizado de esencias florales.",
-      "Apta para todas las edades, complemento no farmacológico.",
-      "Duración: 30–40 minutos.",
-    ],
-  },
-  {
-    title: "Meditación guiada",
-    desc: "Prácticas respiratorias y visualizaciones para habitar el presente.",
-    alt: "Meditación guiada con respiración consciente y visualizaciones para serenidad.",
-    Icon: Leaf,
-    detalle: [
-      "Enfoque en respiración, presencia y autoescucha.",
-      "Guía amorosa y progresiva para principiantes.",
-      "Puede incluir body-scan y visualizaciones suaves.",
-      "Duración: 30–45 minutos.",
-    ],
-  },
-  {
-    title: "Respiración consciente",
-    desc: "Secuencias simples para regular energía, foco y ansiedad.",
-    alt: "Sesión de respiración consciente para regular energía y reducir ansiedad.",
-    Icon: Wind,
-    detalle: [
-      "Pranayamas adaptados a tu estado y objetivo.",
-      "Herramientas prácticas para el día a día.",
-      "Ayuda a conciliar el sueño y mejorar el foco.",
-      "Duración: 25–40 minutos.",
-    ],
-  },
-  {
-    title: "Masaje sonoro",
-    desc: "Micro vibraciones sobre el cuerpo para soltar y restaurar.",
-    alt: "Masaje sonoro con instrumentos suaves aplicados cerca del cuerpo.",
-    Icon: Music2,
-    detalle: [
-      "Aplicación cercana de sonido en puntos clave.",
-      "Alivia rigidez y favorece el descanso.",
-      "Se realiza vestido y de forma respetuosa.",
-      "Duración: 40–55 minutos.",
+
+      "Precio: $ 35.000 ARS",
+      "Duración: 60 minutos",
     ],
   },
 ];

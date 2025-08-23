@@ -20,7 +20,7 @@ const Footer = () => {
           />
           <div>
             <h2 className="text-base font-semibold tracking-tight text-neutral-900">
-              Volver a mi
+              Terapias complementarias
             </h2>
             <p className="text-sm text-neutral-700">
               Espacio de bienestar, calma y presencia.
@@ -32,11 +32,11 @@ const Footer = () => {
         <div className="text-sm text-neutral-900 sm:text-right space-y-1">
           <p className="font-semibold">Centro Terapéutico Oroño</p>
           <p>Bv. Oroño 435, Rosario, Santa Fe</p>
-          <p>Lun–Vie 09:00–18:00 · Sáb 10:00–14:00</p>
+          <p>Lun–Vie 08:00–21:00 · Sáb 09:00–15:00</p>
 
           <div className="flex sm:justify-end gap-3 pt-1">
             <a
-              href="https://www.instagram.com/fana_ninotti"
+              href="https://www.instagram.com/terapiascomplementarias.ok"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 hover:opacity-80 transition-opacity duration-300"
@@ -45,7 +45,7 @@ const Footer = () => {
               <FaInstagram size={16} />
             </a>
             <a
-              href="https://wa.me/543415155611"
+              href="https://wa.me/543416950445"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 hover:opacity-80 transition-opacity duration-300"

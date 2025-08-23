@@ -29,7 +29,7 @@ const Header = () => {
              after:transition-transform after:duration-1000 after:pointer-events-none overflow-hidden"
             style={{ display: "inline-block" }}
           >
-            Volver a mi
+            Terapias complementarias
           </span>
         </Link>
 
@@ -38,13 +38,13 @@ const Header = () => {
             <Link to="/sesiones">Sesiones</Link>
           </Button>
           <Button variant="navlink" asChild>
-            <Link to="/nosotros">Nosotros</Link>
+            <Link to="/nosotros">Sobre mí</Link>
           </Button>
           <Button variant="navlink" asChild>
             <Link to="/contacto">Contacto</Link>
           </Button>
           <Button variant="navlink" asChild>
-            <Link to="/textos">Textos</Link>
+            <Link to="/textos">Reflexiones</Link>
           </Button>
         </nav>
 
