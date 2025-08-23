@@ -37,7 +37,7 @@ export default function SessionModal({ open, onOpenChange, data }: Props) {
 
             <div className="mt-5 flex items-center justify-between">
               <a
-                href="https://wa.me/543415155611"
+                href="https://wa.me/543416950445"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-emerald-700 hover:opacity-80 transition-opacity"

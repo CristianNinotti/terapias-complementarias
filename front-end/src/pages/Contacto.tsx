@@ -81,13 +81,13 @@ const Contacto = () => {
             </h1>
 
             <p className="relative text-xl md:text-2xl font-semibold tracking-tight text-emerald-900 mb-8 pb-2">
-              Coordiná tu sesión o escribinos tus dudas.
+              Coordiná tu sesión o escribime tus dudas.
             </p>
 
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               <Button asChild className="bg-emerald-700 hover:bg-emerald-600 text-white">
                 <a
-                  href="https://www.instagram.com/fana_ninotti"
+                  href="https://www.instagram.com/terapiascomplementarias.ok"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2"
@@ -98,7 +98,7 @@ const Contacto = () => {
 
               <Button asChild className="bg-emerald-700 hover:bg-emerald-600 text-white">
                 <a
-                  href="https://wa.me/543415155611"
+                  href="https://wa.me/543416950445"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2"
@@ -111,7 +111,7 @@ const Contacto = () => {
             {/* Formulario de contacto */}
             <section id="email-form" className="mt-8">
               <h2 className="relative text-2xl md:text-3xl font-semibold tracking-tight text-emerald-900 mb-8 pb-2">
-                Escribinos
+                Escribime
               </h2>
 
               <div className="bg-background/70 backdrop-blur-sm rounded-xl p-4 md:p-6 shadow-lg">

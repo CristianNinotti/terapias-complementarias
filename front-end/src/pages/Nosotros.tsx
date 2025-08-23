@@ -16,7 +16,7 @@ const Nosotros = () => {
     >
 
       <SEO
-        title="Nosotros | Terapias alternativas"
+        title="Sobre mí | Terapias alternativas"
         description="Conocé nuestro enfoque humano y respetuoso para tu bienestar integral."
         canonicalPath="/nosotros"
       />
@@ -26,38 +26,38 @@ const Nosotros = () => {
         {/* Título */}
         <h1 className="relative text-3xl md:text-4xl font-semibold tracking-tight text-emerald-800 mb-10 pb-2
                        after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full">
-          Sobre nosotros
+          Sobre mí
         </h1>
 
         {/* Intro */}
         <section className="space-y-4 text-neutral-700">
           <p className="text-lg leading-relaxed">
-            Somos un <span className="font-semibold text-emerald-800">espacio de bienestar</span> dedicado a acompañar a cada persona en su camino de sanación y autoconocimiento.
+            Soy <span className="font-semibold text-emerald-800">Agustina Peña</span> , terapéutica holística y acompañante en bioneuroemoción, dedicada a ayudar a las personas a ordenar más rápida y conscientemente su vida física, psicológica y emocional.
             Creemos en la importancia de la calma, la presencia y el equilibrio como pilares para una vida plena.
           </p>
           <p className="text-lg leading-relaxed">
-            Nuestro enfoque es <span className="italic">humano, cercano y respetuoso</span>, combinando técnicas suaves con escucha activa y un profundo compromiso con el cuidado integral.
+            A través de las sesiones particulares y cursos grupales que imparto, acompaño a los consultantes a realizar cambios de percepción respecto a una situación o conflicto que se repite en sus vidas. 
           </p>
         </section>
 
         {/* Valores */}
         <section className="mt-12 grid gap-8 md:grid-cols-3">
           <div className="rounded-2xl bg-white/80 backdrop-blur-sm p-6 border border-black/10 shadow-sm">
-            <h2 className="font-semibold text-emerald-800 mb-2">🌱 Escucha</h2>
+            <h2 className="font-semibold text-emerald-800 mb-2">🌱 Autoindagación</h2>
             <p className="text-sm text-neutral-700">
-              Brindamos un espacio seguro para expresarte con libertad y sin juicios.
+              Es una herramienta de autoconciencia que implica cuestionar el diálogo interno y las creencias inconscientes para identificar y transformar las causas de nuestros conflictos y autosabotaje.
             </p>
           </div>
           <div className="rounded-2xl bg-white/80 backdrop-blur-sm p-6 border border-black/10 shadow-sm">
-            <h2 className="font-semibold text-emerald-800 mb-2">🌸 Calma</h2>
+            <h2 className="font-semibold text-emerald-800 mb-2">🌸 Responsabilidad Personal</h2>
             <p className="text-sm text-neutral-700">
-              Creamos un entorno sereno que invita a bajar el ritmo y conectar con tu interior.
+              Se trata de un camino para hacerse cargo de uno mismo, renunciar a culpar a otros y, a través de la comprensión, encontrar la paz interior y la capacidad de transformar la propia vida.
             </p>
           </div>
           <div className="rounded-2xl bg-white/80 backdrop-blur-sm p-6 border border-black/10 shadow-sm">
-            <h2 className="font-semibold text-emerald-800 mb-2">✨ Equilibrio</h2>
+            <h2 className="font-semibold text-emerald-800 mb-2">✨ Cambio de percepción</h2>
             <p className="text-sm text-neutral-700">
-              Acompañamos tu proceso hacia la armonía física, emocional y energética.
+              La meta es cambiar la forma de interpretar los sucesos y conflictos, dándoles un nuevo sentido para gestionarlos de manera más equilibrada y saludable.
             </p>
           </div>
         </section>
