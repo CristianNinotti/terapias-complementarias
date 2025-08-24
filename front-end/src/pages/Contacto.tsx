@@ -14,18 +14,6 @@ const Contacto = () => {
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState(false); // Modal de error (testear cuando la API esté caída)
 
-
-  // ✅ Simulador de error (mismo nivel que handleSubmit) Con linea 163 a 181 BORRAR
-  const simulateFailedFlow = () => {
-    if (sending) return;      // evita dobles clics
-    setSending(true);         // muestra el spinner del botón "Enviar"
-    setTimeout(() => {
-      setError(true);         // abre el modal de error
-      setSending(false);      // apaga el spinner
-    }, 1200);
-  };
-  // ✅ Simulador de error (mismo nivel que handleSubmit)  Con linea 163 a 181 BORRAR
-
   // Handler que me mantiene en la página y no me envía a FormSubmit
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -38,7 +26,8 @@ const Contacto = () => {
     if (userEmail) data.set("_replyto", String(userEmail));
 
     try {
-      const res = await fetch("https://formsubmit.co/cristianninotti03@gmail.com", {
+      // sesiones.complementarias@gmail.com cambiar por este
+            const res = await fetch("https://formsubmit.co/cristianninotti03@gmail.com", {
         method: "POST",
         body: data,
         headers: { Accept: "application/json" }, // mejor manejo de errores
@@ -124,11 +113,16 @@ const Contacto = () => {
                   <input
                     className="border rounded p-3 bg-background"
                     type="text"
-                    name="name"
+                    name="nombre"
                     placeholder="Nombre"
                     required
                   />
-                  <input className="border rounded p-3 bg-background" type="text" name="apellido" placeholder="Apellido" required />
+                  <input 
+                    className="border rounded p-3 bg-background" 
+                    type="text" 
+                    name="apellido" 
+                    placeholder="Apellido" 
+                    required />
                   <input
                     className="border rounded p-3 bg-background"
                     type="email"
@@ -136,10 +130,16 @@ const Contacto = () => {
                     placeholder="Email"
                     required
                   />
-                  <input className="border rounded p-3 bg-background" type="tel" name="telefono" placeholder="Número de contacto" pattern="[0-9+ ]+" required />
+                  <input 
+                    className="border rounded p-3 bg-background" 
+                    type="tel" 
+                    name="telefono" 
+                    placeholder="Número de contacto" 
+                    pattern="[0-9+ ]+" 
+                    required />
                   <textarea
                     className="border rounded p-3 bg-background min-h-[120px]"
-                    name="message"
+                    name="mensaje"
                     placeholder="Mensaje"
                     required
                   />
@@ -159,26 +159,6 @@ const Contacto = () => {
                     )}
                   </Button>
                 </form>
-
-                {/*  Botón de prueba (solo en dev)  SIMULACION DE SERVICIO FORM SUBMIT CAIDO CAIDA linea 17 a 26 borrar tambien*/}
-                {process.env.NODE_ENV !== "production" && (
-                  <div className="mt-3">
-                    <Button
-                      type="button"
-                      onClick={simulateFailedFlow}
-                      disabled={sending}
-                      className="bg-emerald-700 hover:bg-emerald-600 text-white"
-                    >
-                      {sending ? (
-                        <span className="flex items-center justify-center gap-2">
-                          <Loader2 className="animate-spin" size={18} /> Simulando…
-                        </span>
-                      ) : (
-                        "Simular error de envío"
-                      )}
-                    </Button>
-                  </div>
-                )} {/*/*  Botón de prueba (solo en dev)  SIMULACION DE SERVICIO FORM SUBMIT CAIDO CAIDA linea 17 a 26 borrar tambien*/}
 
                 <p className="text-sm font-medium text-muted-foreground mt-2 text-emerald-900">
                   Tus datos serán usados solo para responder tu consulta.
