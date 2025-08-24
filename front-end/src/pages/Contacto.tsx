@@ -26,8 +26,7 @@ const Contacto = () => {
     if (userEmail) data.set("_replyto", String(userEmail));
 
     try {
-      // sesiones.complementarias@gmail.com cambiar por este
-            const res = await fetch("https://formsubmit.co/cristianninotti03@gmail.com", {
+            const res = await fetch("https://formsubmit.co/sesiones.complementarias@gmail.com", {
         method: "POST",
         body: data,
         headers: { Accept: "application/json" }, // mejor manejo de errores
@@ -113,33 +112,33 @@ const Contacto = () => {
                   <input
                     className="border rounded p-3 bg-background"
                     type="text"
-                    name="nombre"
+                    name="Nombre"
                     placeholder="Nombre"
                     required
                   />
                   <input 
                     className="border rounded p-3 bg-background" 
                     type="text" 
-                    name="apellido" 
+                    name="Apellido" 
                     placeholder="Apellido" 
                     required />
                   <input
                     className="border rounded p-3 bg-background"
                     type="email"
-                    name="email"
+                    name="Email"
                     placeholder="Email"
                     required
                   />
                   <input 
                     className="border rounded p-3 bg-background" 
                     type="tel" 
-                    name="telefono" 
+                    name="Teléfono" 
                     placeholder="Número de contacto" 
                     pattern="[0-9+ ]+" 
                     required />
                   <textarea
                     className="border rounded p-3 bg-background min-h-[120px]"
-                    name="mensaje"
+                    name="Mensaje"
                     placeholder="Mensaje"
                     required
                   />
