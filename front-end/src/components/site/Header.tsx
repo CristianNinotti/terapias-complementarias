@@ -41,10 +41,10 @@ const Header = () => {
             <Link to="/nosotros">Sobre mí</Link>
           </Button>
           <Button variant="navlink" asChild>
-            <Link to="/contacto">Contacto</Link>
+            <Link to="/textos">Reflexiones</Link>
           </Button>
           <Button variant="navlink" asChild>
-            <Link to="/textos">Reflexiones</Link>
+            <Link to="/contacto">Contacto</Link>
           </Button>
         </nav>
 
