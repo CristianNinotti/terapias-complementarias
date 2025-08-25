@@ -74,7 +74,7 @@ export default function Reflexiones() {
   return (
     <BackgroundLayout>
       <SEO
-        title="Reflexiones | Terapias alternativas"
+        title="Reflexiones | Terapias complementarias"
         description="Frases y pensamientos para habitar la calma y la presencia."
         canonicalPath="/reflexiones"
       />
