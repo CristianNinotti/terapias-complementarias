@@ -2,7 +2,7 @@ import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import SEO from "@/components/SEO";
 
-const Nosotros = () => {
+const SobreMi = () => {
 
   return (
     
@@ -16,9 +16,9 @@ const Nosotros = () => {
     >
 
       <SEO
-        title="Sobre mí | Terapias alternativas"
+        title="Sobre mí | Terapias complementarias "
         description="Conocé nuestro enfoque humano y respetuoso para tu bienestar integral."
-        canonicalPath="/nosotros"
+        canonicalPath="/sombremi"
       />
       <Header />
 
@@ -77,4 +77,4 @@ const Nosotros = () => {
   );
 };
 
-export default Nosotros;
+export default SobreMi;

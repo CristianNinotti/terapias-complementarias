@@ -6,7 +6,7 @@ const Index = () => {
   return (
     <div id="inicio" className="min-h-screen flex flex-col bg-background relative overflow-hidden">
       <SEO
-        title="Volver a mi | Terapias alternativas"
+        title="Terapias complementarias"
         description="Espacio de bienestar, calma y presencia. Terapias alternativas para tu equilibrio físico, emocional y energético."
         canonicalPath="/"
       />

@@ -53,7 +53,7 @@ const Contacto = () => {
 
       >
         <SEO
-          title="Contacto | Terapias alternativas"
+          title="Contacto | Terapias complementarias"
           description="Reservá tu sesión o escribinos por consultas. Estamos para ayudarte."
           canonicalPath="/contacto"
         />

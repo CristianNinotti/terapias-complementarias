@@ -19,7 +19,7 @@ const Sesiones = () => {
   return (
     <BackgroundLayout>
       <SEO
-        title="Sesiones | Terapias alternativas"
+        title="Sesiones | Terapias complementarias"
         description="Explorá nuestras sesiones: Reiki, Sonoterapia y Flores de Bach."
         canonicalPath="/sesiones"
       />
