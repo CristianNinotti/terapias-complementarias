@@ -1,12 +1,15 @@
 import type { Config } from "tailwindcss";
+import animate from "tailwindcss-animate";
+import lineClamp from "@tailwindcss/line-clamp";
 
 export default {
 	darkMode: ["class"],
 	content: [
+		"./index.html",
 		"./pages/**/*.{ts,tsx}",
 		"./components/**/*.{ts,tsx}",
 		"./app/**/*.{ts,tsx}",
-		"./src/**/*.{ts,tsx}",
+		"./src/**/*.{js,ts,jsx,tsx}",
 	],
 	prefix: "",
 	theme: {
@@ -14,7 +17,8 @@ export default {
 			center: true,
 			padding: '2rem',
 			screens: {
-				'2xl': '1400px'
+				'2xl': '1400px',
+				'3xl': '3000px'
 			}
 		},
 		extend: {
@@ -92,5 +96,6 @@ export default {
 			}
 		}
 	},
-	plugins: [require("tailwindcss-animate")],
+	plugins: [animate, lineClamp],
+	
 } satisfies Config;

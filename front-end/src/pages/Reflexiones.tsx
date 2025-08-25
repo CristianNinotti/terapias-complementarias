@@ -8,15 +8,7 @@ import BackgroundLayout from "@/components/BackgroundLayout";
 import type { Variants } from "framer-motion";
 import type { LucideIcon } from "lucide-react";
 import { Ear, Wind, HeartHandshake, Eye, Sparkles, BedDouble } from "lucide-react";
-
-const reflexionesData = [
-  { text: "Tu poder no hace ruido, pero transforma todo.", tag: "Presencia" },
-  { text: "Sanar no es volver a ser quien eras, es abrazar quien sos hoy.", tag: "Sanación" },
-  { text: "Volver a mí es aprender a escuchar el silencio de adentro.", tag: "Escucha" },
-  { text: "No necesitás parecerte a nadie para ser la más poderosa de tu lugar.", tag: "Autenticidad" },
-  { text: "Respirá. Lo que no se suelta, pesa.", tag: "Respiración" },
-  { text: "El descanso también es un acto de amor propio.", tag: "Descanso" },
-] as const;
+import { reflexionesData, type Reflexion } from "@/lib/reflexiones";
 
 const cardVariants: Variants = {
   hidden: { opacity: 0, y: 16 },
@@ -59,7 +51,7 @@ const cardInView: Variants = {
 
 export default function Reflexiones() {
   const [open, setOpen] = useState(false);
-  const [active, setActive] = useState<(typeof reflexionesData)[number] | null>(null);
+  const [active, setActive] = useState<Reflexion | null>(null);
 
   const abrir = (item: (typeof reflexionesData)[number]) => {
     setActive(item);
@@ -102,7 +94,8 @@ export default function Reflexiones() {
                 key={item.text}
                 variants={cardInView}
                 className="group relative cursor-pointer rounded-2xl border border-black/10 bg-white/80 backdrop-blur-sm p-6 shadow-sm
-                   transition-[box-shadow,transform] duration-500 hover:-translate-y-1 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-emerald-300"
+                          transition-[box-shadow,transform] duration-500 hover:-translate-y-1 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-emerald-300
+                          min-h-[160px] flex flex-col justify-between"
                 onClick={() => abrir(item)}
                 role="button"
                 tabIndex={0}
@@ -115,7 +108,7 @@ export default function Reflexiones() {
                 <div className="absolute -top-3 -left-1 text-emerald-300/60 text-5xl select-none">“</div>
 
                 {/* Texto */}
-                <p className="relative z-[1] text-[15px] leading-relaxed text-neutral-800">
+                <p className="relative z-[1] text-[15px] leading-relaxed text-neutral-800 line-clamp-3 text-justify">
                   {item.text}
                 </p>
 
@@ -162,7 +155,7 @@ export default function Reflexiones() {
             aria-modal="true"
           >
             <motion.div
-              className="relative max-w-xl w-full rounded-2xl border border-black/10 bg-white/90 backdrop-blur p-6 shadow-2xl"
+              className="relative max-w-xl w-full max-h-[80vh] overflow-y-auto rounded-2xl border border-black/10 bg-white/90 backdrop-blur p-6 shadow-2xl pr-4 nice-scroll"
               initial={{ y: 24, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: 24, opacity: 0 }}
@@ -178,7 +171,7 @@ export default function Reflexiones() {
               </button>
 
               <div className="text-emerald-900/90 text-sm font-medium mb-2">{active.tag}</div>
-              <p className="text-neutral-800 text-lg leading-relaxed">
+              <p className="text-neutral-800 text-lg leading-relaxed text-justify pr-2">
                 {active.text}
               </p>
 

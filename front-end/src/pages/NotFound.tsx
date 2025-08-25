@@ -3,6 +3,8 @@ import { Leaf } from "lucide-react";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import SEO from "@/components/SEO";
+import { Button } from "@/components/ui/button";
+import { Home } from "lucide-react";
 
 const NotFound = () => {
 
@@ -45,12 +47,12 @@ const NotFound = () => {
 
           {/* Tarjeta vidriada con acciones */}
           <div className="mt-6">
-            <Link
-              to="/"
-              className="rounded-md border border-emerald-200 px-4 py-2 text-sm text-emerald-800 bg-white hover:bg-emerald-50 transition"
-            >
-              Volver al inicio
-            </Link>
+            <Button asChild className="bg-emerald-700 hover:bg-emerald-600 text-white">
+              <Link to="/" className="flex items-center gap-2">
+                <Home size={18} />
+                Volver al inicio
+              </Link>
+            </Button>
           </div>
 
         </section>
