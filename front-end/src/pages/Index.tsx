@@ -38,15 +38,15 @@ const Index = () => {
         {/* Capa para oscurecer el video si lo deseas */}
         <div className="absolute top-0 left-0 w-full h-full bg-black/3 z-10 pointer-events-none" />
         <section className="container mx-auto py-16 md:py-24 relative z-20">
-          <article className="mx-auto max-w-3xl text-center">
+          <article className="mx-auto max-w-3xl 2xl:max-w-6xl text-center">
             <h1
-              className="text-4xl md:text-5xl font-extrabold tracking-tight mb-6"
+              className="text-4xl md:text-5xl 2xl:text-7xl font-extrabold tracking-tight mb-6"
               style={{ color: "#FFF9F0" }}
             >
               Terapias complementarias para tu bienestar
             </h1>
             <p
-              className="text-lg md:text-xl mb-8"
+              className="text-lg 2xl:text-3xl md:text-xl mb-8"
               style={{ color: "#FFF9F0" }}
             >
               Te acompaño a transitar un proceso único de autoindagación y autoconocimiento, con el fin de dejar de ser quien crees ser, y comenzar a ser quien eres.
