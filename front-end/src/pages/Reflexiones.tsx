@@ -72,15 +72,15 @@ export default function Reflexiones() {
       />
       <Header />
 
-      <main className="container mx-auto flex-1 py-12 md:py-16 min-h-[calc(100dvh-var(--header-h)-var(--footer-h))]">
-        <h1 className="relative text-3xl md:text-4xl font-semibold tracking-tight text-emerald-800 mb-8 pb-2
+      <main className="container mx-auto flex-1 py-12 md:py-16 2xl:py-20">
+        <h1 className="relative text-3xl md:text-4xl 2xl:text-5xl font-semibold tracking-tight text-emerald-800 mb-8 2xl:mb-10 pb-2
                        after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full">
           Reflexiones
         </h1>
 
         {/* Grid animado */}
         <motion.div
-          className="grid gap-6 md:grid-cols-2"
+          className="grid gap-6 2xl:gap-8 md:grid-cols-2 2xl:grid-cols-3 items-stretch"
           variants={gridVariants}
           initial="hidden"
           whileInView="show"
@@ -93,9 +93,9 @@ export default function Reflexiones() {
               <motion.article
                 key={item.text}
                 variants={cardInView}
-                className="group relative cursor-pointer rounded-2xl border border-black/10 bg-white/80 backdrop-blur-sm p-6 shadow-sm
+                className="group relative cursor-pointer rounded-2xl border border-black/10 bg-white/80 backdrop-blur-sm p-6 2xl:p-7 shadow-sm
                           transition-[box-shadow,transform] duration-500 hover:-translate-y-1 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-emerald-300
-                          min-h-[160px] flex flex-col justify-between"
+                          min-h-[160px] 2xl:min-h-[200px] h-full flex flex-col justify-between"
                 onClick={() => abrir(item)}
                 role="button"
                 tabIndex={0}
@@ -105,20 +105,20 @@ export default function Reflexiones() {
                 <div className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-br from-emerald-100/25 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
                 {/* Comillas decorativas */}
-                <div className="absolute -top-3 -left-1 text-emerald-300/60 text-5xl select-none">“</div>
+                <div className="absolute -top-3 2xl:-top-4 -left-1 text-emerald-300/60 text-5xl 2xl:text-6xl select-none">“</div>
 
                 {/* Texto */}
-                <p className="relative z-[1] text-[15px] leading-relaxed text-neutral-800 line-clamp-3 text-justify">
+                <p className="relative z-[1] text-[15px] 2xl:text-xl leading-relaxed text-neutral-800 line-clamp-3 2xl:line-clamp-4 text-justify">
                   {item.text}
                 </p>
 
                 {/* Etiqueta + iconito */}
-                <div className="mt-4 inline-flex items-center gap-2 text-xs text-emerald-800/90">
-                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-1 ring-1 ring-emerald-200">
-                    <TagIcon size={14} className="text-emerald-700" />
+                <div className="mt-4 inline-flex items-center gap-2 text-xs 2xl:text-base text-emerald-800/90">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-1 2xl:px-2.5 2xl:py-1.5 ring-1 ring-emerald-200">
+                    <TagIcon size={14} className="text-emerald-700 2xl:h-4 2xl:w-4" />
                     {item.tag}
                   </span>
-                  <span className="relative inline-block text-emerald-700
+                  <span className="relative 2xl:text-lg inline-block text-emerald-700
                             after:absolute after:bottom-[-2px] after:left-1/2 after:translate-x-[-50%] after:h-[1px] after:w-0 after:bg-current
                             after:transition-all after:duration-500 group-hover:after:w-[60%]">
                     Leer
@@ -155,7 +155,7 @@ export default function Reflexiones() {
             aria-modal="true"
           >
             <motion.div
-              className="relative max-w-xl w-full max-h-[80vh] overflow-y-auto rounded-2xl border border-black/10 bg-white/90 backdrop-blur p-6 shadow-2xl pr-4 nice-scroll"
+              className="relative max-w-xl 2xl:max-w-3xl w-full max-h-[80vh] 2xl:max-h-[100vh] overflow-y-auto rounded-2xl border border-black/10 bg-white/90 backdrop-blur p-6 2xl:px-10 shadow-2xl pr-4 nice-scroll"
               initial={{ y: 24, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: 24, opacity: 0 }}
@@ -170,21 +170,21 @@ export default function Reflexiones() {
                 <X size={20} />
               </button>
 
-              <div className="text-emerald-900/90 text-sm font-medium mb-2">{active.tag}</div>
-              <p className="text-neutral-800 text-lg leading-relaxed text-justify pr-2">
+              <div className="text-emerald-900/90 text-sm 2xl:text-lg font-medium mb-2">{active.tag}</div>
+              <p className="text-neutral-800 text-lg 2xl:text-[1.5rem] leading-relaxed text-justify pr-2">
                 {active.text}
               </p>
 
               {/* Línea zen y CTA suave */}
               <div className="mt-6 flex items-center justify-between">
-                <span className="relative inline-block text-emerald-800 after:absolute after:bottom-[-2px] after:left-0 after:h-[2px] after:w-[60px] after:bg-emerald-300 after:rounded-full">
+                <span className="relative 2xl:text-lg inline-block text-emerald-800 after:absolute after:bottom-[-2px] after:left-0 after:h-[2px] after:w-[60px] after:bg-emerald-300 after:rounded-full">
                   Reflexión
                 </span>
                 <button
                   onClick={() => {
                     navigator.clipboard?.writeText(active.text).catch(() => { });
                   }}
-                  className="text-sm text-emerald-700 hover:opacity-80 transition"
+                  className="text-sm 2xl:text-lg text-emerald-700 hover:opacity-80 transition"
                 >
                   Copiar
                 </button>
