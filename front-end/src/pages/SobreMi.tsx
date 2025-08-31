@@ -47,7 +47,7 @@ const SobreMi = () => {
           {/* Valores (más anchas y menos altas) */}
           <section className="mt-12 grid gap-12 grid-cols-[repeat(auto-fit,minmax(320px,1fr))] items-stretch">
             <div className="rounded-2xl bg-white/80 backdrop-blur-sm p-7 2xl:p-6 3xl:p-8 border border-black/10 shadow-sm
-                            min-h-[140px] 2xl:min-h-[170px] 3xl:min-h-[250px] flex flex-col gap-4">
+                            min-h-[140px] 2xl:min-h-[170px] 3xl:min-h-[250px] flex flex-col gap-6">
               <h2 className="font-semibold text-emerald-800 3xl:text-4xl">🌱 Autoindagación</h2>
               <p className="text-sm text-neutral-700 3xl:text-2xl line-clamp-4">
                 Es una herramienta de autoconciencia que implica cuestionar el diálogo interno y las creencias inconscientes para identificar y transformar las causas de nuestros conflictos y autosabotaje.
@@ -55,7 +55,7 @@ const SobreMi = () => {
             </div>
 
             <div className="rounded-2xl bg-white/80 backdrop-blur-sm p-6 2xl:p-7 3xl:p-8 border border-black/10 shadow-sm
-                            min-h-[140px] 2xl:min-h-[170px] 3xl:min-h-[250px] flex flex-col gap-4">
+                            min-h-[140px] 2xl:min-h-[170px] 3xl:min-h-[250px] flex flex-col gap-6">
               <h2 className="font-semibold text-emerald-800 3xl:text-4xl">🌸 Responsabilidad Personal</h2>
               <p className="text-sm text-neutral-700 3xl:text-2xl line-clamp-4">
                 Se trata de un camino para hacerse cargo de uno mismo, renunciar a culpar a otros y, a través de la comprensión, encontrar la paz interior y la capacidad de transformar la propia vida.
@@ -63,7 +63,7 @@ const SobreMi = () => {
             </div>
 
             <div className="rounded-2xl bg-white/80 backdrop-blur-sm p-6 2xl:p-7 3xl:p-8 border border-black/10 shadow-sm
-                            min-h-[140px] 2xl:min-h-[170px] 3xl:min-h-[250px] flex flex-col gap-4">
+                            min-h-[140px] 2xl:min-h-[170px] 3xl:min-h-[250px] flex flex-col gap-6">
               <h2 className="font-semibold text-emerald-800 3xl:text-4xl">✨ Cambio de percepción</h2>
               <p className="text-sm text-neutral-700 3xl:text-2xl line-clamp-4">
                 La meta es cambiar la forma de interpretar los sucesos y conflictos, dándoles un nuevo sentido para gestionarlos de manera más equilibrada y saludable.
