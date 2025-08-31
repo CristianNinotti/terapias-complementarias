@@ -20,14 +20,20 @@ const SobreMi = () => {
       <Header />
 
       {/* En 2K (3xl): el main se vuelve flex-col y ocupa el alto */}
-      <main className="w-full flex-1 py-12 md:py-16 px-6 md:px-12 3xl:px-28 text-left 3xl:flex 3xl:flex-col">
+      <main className="container mx-auto flex-1 py-6 md:py-16 text-left
+                 3xl:max-w-none 3xl:mx-0 3xl:px-28 3xl:py-20 3xl:flex 3xl:flex-col
+                 4xl:py-28">
         {/* Título fijo arriba */}
         <h1
-          className="relative mt-12 3xl:mt-20 text-3xl md:text-4xl font-semibold tracking-tight text-emerald-800 mb-6 pb-2
-               after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full 3xl:text-6xl 4xl:text-7xl"
+          className="relative text-3xl md:text-4xl 2xl:text-5xl 4xl:text-7xl
+             font-semibold tracking-tight text-emerald-800 mb-6 pb-2
+             after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full
+             fhd:text-5xl 3xl:text-5xl 3xl:mt-0 3xl:mb-10"
         >
           Sobre mí
         </h1>
+
+
 
         {/* Solo en 2K: distribuimos Intro + Valores + Cierre para ocupar el alto disponible */}
         <div className="3xl:flex 3xl:flex-1 3xl:flex-col 3xl:justify-evenly">
