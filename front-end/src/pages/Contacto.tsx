@@ -58,12 +58,12 @@ const Contacto = () => {
         <Header />
 
         {/* ⬅️ Escalado de espacios por resolución grande */}
-        <main className="container mx-auto flex-1 py-12 md:py-16 2xl:py-20 3xl:py-24 4xl:py-28">
+        <main className="container mx-auto flex-1 py-12 md:py-16 2xl:py-16 3xl:py-14 4xl:py-28">
           {/* ⬅️ max-w progresivo para FHD/2K/4K sin romper lectura */}
           <div className="mx-auto w-full max-w-2xl md:max-w-3xl 2xl:max-w-4xl 3xl:max-w-5xl 4xl:max-w-6xl px-4">
             {/* ⬅️ Tipografía escala por breakpoints grandes */}
             <h1
-              className="relative text-3xl md:text-4xl 2xl:text-5xl 3xl:text-6xl 4xl:text-7xl
+              className="relative text-3xl md:text-4xl 2xl:text-5xl 3xl:text-5xl 4xl:text-7xl
                          font-semibold tracking-tight text-emerald-800 mb-8 pb-2
                          after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full"
             >
