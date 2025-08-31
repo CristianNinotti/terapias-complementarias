@@ -27,18 +27,18 @@ const Sesiones = () => {
 
       {/* ⬅️ AUMENTO de padding por resolución grande para que respire */}
       {/* ⬅️ La clase container ya respeta tus container.screens (tope de ancho por 2xl/3xl/4xl) */}
-      <main className="container mx-auto flex-1 py-12 md:py-16 2xl:py-20 3xl:py-12 3xl:mx-12 4xl:py-28 min-h-screen ">
+      <main className="container mx-auto flex-1 py-12 md:py-16 2xl:py-8 3xl:py-8 3xl:mx-12 4xl:py-28 min-h-screen ">
         {/* ⬅️ Escalado tipográfico por FHD/2K/4K */}
         <h1
-          className="relative text-3xl md:text-4xl 2xl:text-5xl 3xl:text-6xl 4xl:text-7xl
+          className="relative text-3xl md:text-4xl 2xl:text-5xl 4xl:text-7xl
                      font-semibold tracking-tight text-emerald-800 mb-8 pb-2 
-                     after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full fhd:text-6xl fhd:m-10 3xl:text-6xl 3xl:m-20"
+                     after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full fhd:text-5xl fhd:m-10 3xl:text-5xl 3xl:m-10"
         >
           Sesiones
         </h1>
 
         {/* ⬅️ GRID más densa a mayor resolución + gaps más amplios */}
-        <div className="grid gap-6 md:grid-cols-3 2xl:grid-cols-4 3xl:grid-cols-3 4xl:grid-cols-6 2xl:gap-8 3xl:gap-10 fhd:gap-12 fhd:text-2xl fhd:grid-cols-3 fhd:p-9 3xl:text-3xl">
+        <div className="grid gap-6 md:grid-cols-3 2xl:grid-cols-3 3xl:grid-cols-3 4xl:grid-cols-6 2xl:gap-8 3xl:gap-10 fhd:gap-12 fhd:text-2xl fhd:grid-cols-3 fhd:p-9 3xl:text-3xl">
           {sesionesData.map((s) => (
             <SesionesCard key={s.title} data={s} onOpen={abrir} />
           ))}
