@@ -32,7 +32,7 @@ export default function SessionCard({ data, onOpen }: Props) {
         </div>
       </div>
 
-      <h2 className="font-semibold fhd:text-2xl fhd:py-2 tracking-tight text-emerald-800 3xl:text-4xl 3xl:p-3">{title}</h2>
+      <h2 className="font-semibold fhd:text-4xl fhd:py-2 tracking-tight text-emerald-800 3xl:text-4xl 3xl:p-3">{title}</h2>
       <p className="mt-1 text-sm fhd:text-2xl text-neutral-600 3xl:text-3xl">{desc}</p>
 
       {/* CTA sutil */}
