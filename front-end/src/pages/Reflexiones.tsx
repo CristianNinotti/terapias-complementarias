@@ -11,6 +11,7 @@ import { Ear, Wind, HeartHandshake, Eye, Sparkles, BedDouble } from "lucide-reac
 import { reflexionesData, type Reflexion } from "@/lib/reflexiones";
 
 const cardVariants: Variants = {
+
   hidden: { opacity: 0, y: 16 },
   show: (i: number) => ({
     opacity: 1,
@@ -64,7 +65,9 @@ export default function Reflexiones() {
   };
 
   return (
+
     <BackgroundLayout>
+
       <SEO
         title="Reflexiones | Terapias complementarias"
         description="Frases y pensamientos para habitar la calma y la presencia."
@@ -72,7 +75,7 @@ export default function Reflexiones() {
       />
       <Header />
 
-      <main className="container mx-auto flex-1 py-12 md:py-16 2xl:py-20">
+      <main className="container mx-auto flex-1 py-12 md:py-16 2xl:py-20 2xl:w-full 2xl:max-w-none 2xl:px-28">
         <h1 className="relative text-3xl md:text-4xl 2xl:text-5xl font-semibold tracking-tight text-emerald-800 mb-8 2xl:mb-10 pb-2
                        after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full">
           Reflexiones
@@ -193,6 +196,7 @@ export default function Reflexiones() {
           </motion.div>
         )}
       </AnimatePresence>
+      
     </BackgroundLayout>
   );
 }

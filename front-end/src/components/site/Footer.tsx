@@ -13,7 +13,7 @@ const Footer = () => {
   4xl:min-h-[900px] 3xl:mx-0 4xl:mx-0 3xl:pl-0 4xl:pl-0 3xl:pr-0">
 
         {/* Izquierda: logo + nombre + frase */}
-        <div className="flex items-center gap-3 ">
+        <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 justify-center text-center sm:text-left sm:justify-start">
           <img
             src={logo}
             alt="Logo flor de loto"
@@ -31,15 +31,15 @@ const Footer = () => {
         </div>
 
         {/* Derecha: datos + redes */}
-        <div className="text-sm text-neutral-900 sm:text-right space-y-1
+        <div className="text-sm text-neutral-900 text-center sm:text-right space-y-1
                 sm:col-start-2 sm:col-end-3 sm:justify-self-end sm:pr-4
                 3xl:text-2xl 4xl:text-3xl 3xl:justify-self-end 4xl:justify-self-end 3xl:pr-0
-                w-fit 3xl:mr-8">
+                w-full sm:w-fit 3xl:mr-8">
           <p className="font-semibold">Centro Terapéutico Oroño</p>
           <p>Bv. Oroño 435, Rosario, Santa Fe</p>
           <p>Lun–Vie 08:00–21:00 · Sáb 09:00–15:00</p>
 
-          <div className="flex sm:justify-end gap-3 pt-1 ">
+          <div className="flex justify-center sm:justify-end gap-3 pt-1 ">
             <a
               href="https://www.instagram.com/terapiascomplementarias.ok"
               target="_blank"
