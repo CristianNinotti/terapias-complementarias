@@ -23,7 +23,6 @@ export default {
     },
     extend: {
       screens: {
-        fhd: "1920px", // Full HD
         "3xl": "2560px", // 2K / QHD
         "4xl": "3840px", // 4K / UHD
       },
