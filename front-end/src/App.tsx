@@ -6,7 +6,6 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Sesiones from "./pages/Sesiones";
-import Nosotros from "./pages/SobreMi";
 import Contacto from "./pages/Contacto";
 import Reflexiones from "./pages/Reflexiones";
 import SobreMi from "./pages/SobreMi";
