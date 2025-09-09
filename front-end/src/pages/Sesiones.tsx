@@ -27,15 +27,17 @@ const Sesiones = () => {
 
       {/* ⬅️ AUMENTO de padding por resolución grande para que respire */}
       {/* ⬅️ La clase container ya respeta tus container.screens (tope de ancho por 2xl/3xl/4xl) */}
-      <main className="mx-auto w-full max-w-none flex-1 py-6 md:py-16 text-left
-                 2xl:px-28 2xl:py-20
+<main className="container mx-auto flex-1 text-left
+                 py-6 md:py-16
+                 xl:px-20 xl:py-24
+                 2xl:px-28 2xl:py-20 2xl:w-full 2xl:max-w-none
                  3xl:px-28 3xl:py-20 3xl:flex 3xl:flex-col
                  4xl:px-0 4xl:py-28">
         {/* ⬅️ Escalado tipográfico por FHD/2K/4K */}
         <h1
           className="relative text-3xl md:text-4xl 2xl:text-5xl 4xl:text-7xl
                      font-semibold tracking-tight text-emerald-800 mb-8 pb-2 
-                     after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full fhd:text-5xl fhd:m-10 3xl:text-5xl 3xl:m-10"
+                     after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-[60px] after:bg-emerald-300 after:rounded-full fhd:text-5xl fhd:m-10 3xl:text-5xl 3xl:my-10"
         >
           Sesiones
         </h1>
